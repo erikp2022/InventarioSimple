@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Innovative & Tech Palette -->
+    <color name="brand_primary">#102727</color>
+    <color name="brand_secondary">#2C5140</color>
+    <color name="brand_accent">#A2C5A2</color>
+    <color name="brand_surface">#D5DDCF</color>
+
+    <!-- Legacy aliases for compatibility with other layout files -->
+    <color name="primary">#2C5140</color>
+    <color name="primary_dark">#102727</color>
+    <color name="secondary">#606E4E</color>
+    <color name="accent">#A2C5A2</color>
+    <color name="background_light">#D5DDCF</color>
+
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_main">#102727</color>
+    <color name="text_sub">#606E4E</color>
+
+    <color name="entry_green">#2E7D32</color>
+    <color name="exit_red">#C62828</color>
+
+    <color name="status_bar">#102727</color>
+</resources>
